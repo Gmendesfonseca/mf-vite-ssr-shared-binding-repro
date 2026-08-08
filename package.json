@@ -1,0 +1,17 @@
+{
+  "name": "mf-vite-server-shared-binding-lost-repro",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=remote",
+    "start": "node host.mjs"
+  },
+  "dependencies": {
+    "@module-federation/runtime": "2.8.2",
+    "@module-federation/vite": "1.20.5"
+  }
+}
